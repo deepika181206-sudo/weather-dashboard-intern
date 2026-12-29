@@ -1,0 +1,14 @@
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,sans-serif;background:#f3f5fb;color:#17213f;padding:2rem 1rem;line-height:1.5}
+main{max-width:56rem;margin:auto;text-align:center}
+h1{margin-bottom:1.2rem}
+input,button{font:inherit;padding:.65rem 1rem;border-radius:.5rem;border:1px solid #c5cce0}
+button{background:#2f4bd8;color:#fff;border-color:#2f4bd8;cursor:pointer}
+button:disabled{opacity:.5}
+.card{background:#fff;border-radius:1rem;padding:1.5rem;box-shadow:0 4px 18px #1721401a}
+.row{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+ul{list-style:none;padding:0}
+#status{margin:1rem}
+#now .card{margin-bottom:1.2rem}
+.big{font-size:3rem}
+#days{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:.8rem}
